@@ -1,0 +1,11 @@
+
+{
+  "name": "github-actions-docker-project",
+  "version": "1.0.0",
+  "description": "Automated CI/CD using GitHub Actions and Docker",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  }
+}
